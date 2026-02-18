@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hey, I'm Clemens 👋
 
-<!--
-**clemenshelm/clemenshelm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer from Vienna, Austria. 20+ years building web applications, now building AI agents.
 
-Here are some ideas to get you started:
+#### What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🦞 **[Pinchy](https://github.com/heypinchy/pinchy)** — Self-hosted AI agent platform built on [OpenClaw](https://github.com/openclaw/openclaw). Enterprise-ready, offline-capable, open source. Currently building this in public.
+
+🌐 **[clemenshelm.com](https://clemenshelm.com)** — My work, my writing, my projects.
+
+#### What I believe in
+
+- Software should solve real problems, not just exist
+- AI agents are the next paradigm — but they need guardrails
+- Self-hosted > cloud when it comes to your data
+- Ship fast, learn faster
+
+#### Get in touch
+
+- 💼 [LinkedIn](https://linkedin.com/in/clemenshelm)
+- 🦞 [heypinchy.com](https://heypinchy.com)
+- 📧 [hey@clemenshelm.com](mailto:hey@clemenshelm.com)
