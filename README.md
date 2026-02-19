@@ -6,6 +6,8 @@ Software developer from Vienna, Austria. 20+ years building web applications, no
 
 🦞 **[Pinchy](https://github.com/heypinchy/pinchy)** — Self-hosted AI agent platform built on [OpenClaw](https://github.com/openclaw/openclaw). Enterprise-ready, offline-capable, open source. Currently building this in public.
 
+📦 **[openclaw-node](https://github.com/heypinchy/openclaw-node)** — The first Node.js client for OpenClaw's WebSocket API. Connect your app to AI agents in five lines of code.
+
 🌐 **[clemenshelm.com](https://clemenshelm.com)** — My work, my writing, my projects.
 
 #### What I believe in
